@@ -1,0 +1,23 @@
+# 数据集文件 (过大，不提交)
+**/data/cifar-10-python.tar.gz
+**/data/cifar-10-batches-py/
+**/data/cifar-10-batches-py
+
+# 模型检查点 (过大，不提交)
+**/checkpoints/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+**/wget-log*
+**/data/*.zip
